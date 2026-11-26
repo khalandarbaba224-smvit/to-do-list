@@ -1,0 +1,6 @@
+{
+  "name": "Java To-Do List Mini Project",
+  "description": "A complete Java To-Do List application with an interactive task manager, console runner, and downloadable Java OOP source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
